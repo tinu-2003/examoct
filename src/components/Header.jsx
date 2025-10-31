@@ -2,6 +2,7 @@ import Container from 'react-bootstrap/Container';
 import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
 import NavDropdown from 'react-bootstrap/NavDropdown';
+import { Link } from 'react-router-dom';
 
 
 function Header() {
@@ -17,11 +18,13 @@ function Header() {
        
           
           </Nav>
-          <Nav>
-            <Nav.Link href="/agecalculator" className='text-dark fs-4'>Age-Calculator</Nav.Link>
-            <Nav.Link eventKey={2} href="/countries" className='text-dark fs-4'>
-               Countries Details
-            </Nav.Link>
+          <Nav >
+           <Link to='/agecalculator'> <Nav  className='text-dark fs-4 m-3 '>Age-Calculator</Nav></Link>
+           <Link to='/countries'>
+              <Nav  className='text-dark fs-4 m-3'>
+                 Countries Details
+              </Nav>
+           </Link>
           </Nav>
         </Navbar.Collapse>
       </Container>
