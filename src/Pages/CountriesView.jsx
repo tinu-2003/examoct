@@ -35,6 +35,7 @@ function CountriesView() {
 
 
     <div id='bg-img'>
+        <div className="text-center m-5">
           <Form className="m-5">
             <Form.Group className="mb-3">
               <h1 className='m-5'>Enter Country Name</h1>
