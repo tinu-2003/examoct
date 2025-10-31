@@ -17,7 +17,6 @@ function CountriesView() {
 
   const getData = async () => {
     if (!countryName.trim()) {
-      alert('');
 
             Swal.fire({
         title: 'country is empty!',
