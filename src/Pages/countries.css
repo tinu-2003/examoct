@@ -1,0 +1,16 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+#bg-img{
+    
+    width: 100%;
+    height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    background-image: url('https://cdn.dribbble.com/userupload/17363356/file/original-692014d32a4a56f0d6be0b8b18bd96c3.png?resize=400x0');
+}
