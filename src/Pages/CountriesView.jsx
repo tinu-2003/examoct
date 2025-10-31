@@ -7,6 +7,8 @@ import Header from '../components/Header';
 import { useState } from 'react';
 import Form from 'react-bootstrap/Form';
 import Footer from '../components/Footer';
+import Swal from 'sweetalert2'
+
 function CountriesView() {
 
 
@@ -15,7 +17,14 @@ function CountriesView() {
 
   const getData = async () => {
     if (!countryName.trim()) {
-      alert('Please enter a country name.');
+      alert('');
+
+            Swal.fire({
+        title: 'country is empty!',
+        text: 'Please enter a country name.',
+        icon: 'warning',
+        confirmButtonText: 'Cool'
+      })
       return;
     }
 
